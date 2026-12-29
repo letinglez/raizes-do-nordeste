@@ -1,3 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* Tipografia principal do site - Poppins */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
 header {
     background-color: #244B3C;
     color: #F7F3EA;
