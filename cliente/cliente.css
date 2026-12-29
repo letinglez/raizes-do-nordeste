@@ -48,25 +48,21 @@ nav a:hover {
 
 /* Banner principal */
 .banner {
-    padding: 100px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px;
     background-color: #244B3C;
     color: #F7F3EA;
 }
 
-/* Conteúdo do banner */
+/* Área do texto */
 .banner-conteudo {
-    max-width: 700px;
+    flex: 1;
 }
 
-/* Título principal */
-.banner h1 {
-    font-size: 48px;
-    font-weight: 800;
-    line-height: 1.2;
-}
-
-/* Texto complementar */
-.banner p {
-    font-size: 18px;
-    font-weight: 400;
+/* Área da imagem */
+.banner-imagem {
+    flex: 1;
 }
