@@ -3,6 +3,15 @@ header {
     color: #F7F3EA;
     padding: 20px;
     }
+
 .logo {
     width: 100px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
 }
