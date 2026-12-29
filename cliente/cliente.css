@@ -99,3 +99,36 @@ nav a:hover {
     background-color: #F7F3EA;
     transform: translateY(-3px);
 }
+
+/* Título principal do banner */
+.banner h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+
+/* Texto de apoio */
+.banner p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Botão principal */
+.botao-principal {
+    display: inline-block;
+    background-color: #D6A94B;
+    color: #244B3C;
+    padding: 16px 28px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.botao-principal:hover {
+    background-color: #F7F3EA;
+    transform: translateY(-3px);
+}
