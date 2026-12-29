@@ -38,6 +38,14 @@ nav a:hover {
     color: #244B3C;
 }
 
+/* Organização do cabeçalho */
+.cabecalho-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
 /* Banner principal */
 .banner {
     padding: 100px 60px;
